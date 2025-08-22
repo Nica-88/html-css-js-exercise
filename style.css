@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  background: linear-gradient(to right, #D1C6F3, #E9BCAC);
+  color: black;
+  font-family: Arial, sans-serif;
+}
+
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 160px;
+  height: 100vh;
+  background-color: #f8f9fa;
+  padding-top: 2rem;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar a {
+  padding: 15px 20px;
+  display: block;
+  color: #000;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  background-color: #e9ecef;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+.portfolio-section {
+  transition: background-color 0.3s ease;
+  margin-top: 0 ; 
+  padding-bottom: 200px;
+}
+
+.project-title:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
